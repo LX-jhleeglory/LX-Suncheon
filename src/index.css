@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    scroll-behavior: smooth;
+    background-color: var(--lx-bg);
+  }
+}
+
+:root {
+  --lx-deep-blue: #004b87;
+  --lx-light-blue: #00a5d2;
+  --lx-dark: #003366;
+  --lx-navy: #0b1f3a;
+  --lx-bg: #f4f7fa;
+}
+
+.lx-gradient {
+  background: linear-gradient(135deg, #004b87 0%, #003366 100%);
+}
+
+.card-shadow {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+}
+
+.card-shadow-hover:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 75, 135, 0.1), 0 4px 6px -2px rgba(0, 75, 135, 0.05);
+}
+
